@@ -3,6 +3,8 @@
  */
 package com.mycompany.colecciones;
 
+import RepasoExamen.EjerciciosRepaso;
+import RepasoExamen.RepasoExamen;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -43,7 +45,9 @@ public class Colecciones {
         //ejercicio7(sc);
         //ejercicio8(sc);
         //ejercicio9(sc);
-        ejercicio10(sc);
+        //ejercicio10(sc);
+        //RepasoExamen.main(args);
+        EjerciciosRepaso.main(args);
     }
 
     public static void ejercicio1() {
