@@ -17,7 +17,14 @@ public class Multas {
     public static void main(String[] args){
         Map<String, Set<String>> multas = new HashMap<>();
         
-        
+        multas.put("AAA1234", Set.of("Semaforo", "Aparcar", "Thegrefg", "Hola"));
+        multas.put("BBB1234", Set.of("Semaforo", "Hola"));
+        multas.put("CCC1234", Set.of("Aparcar", "Thegrefg", "Hola"));
+        multas.put("DDD1234", Set.of("Semaforo", "Aparcar", "Thegrefg"));
+
+       Map<String, Set<String>> multasThegrefg =  cochesConMulta(multas, "Thegrefg");
+       
+        System.out.println(multasThegrefg);
     }
     
     // Nota: 2,5

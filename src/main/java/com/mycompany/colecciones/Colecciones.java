@@ -5,6 +5,7 @@ package com.mycompany.colecciones;
 
 import RepasoExamen.ColaImpresora;
 import RepasoExamen.EjerciciosRepaso;
+import RepasoExamen.Multas;
 import RepasoExamen.RepasoExamen;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -49,7 +50,8 @@ public class Colecciones {
         //ejercicio10(sc);
         //RepasoExamen.main(args);
         //EjerciciosRepaso.main(args);
-        ColaImpresora.main(args);
+        //ColaImpresora.main(args);
+        Multas.main(args);
     }
 
     public static void ejercicio1() {
