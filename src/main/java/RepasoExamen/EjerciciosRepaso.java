@@ -12,7 +12,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Scanner;
 import java.util.Set;
-import java.util.TreeMap;
 import java.util.TreeSet;
 
 /**
@@ -209,16 +208,26 @@ public class EjerciciosRepaso {
         gastos.put("Comida", new ArrayList<>(List.of(50.50, 40.20)));
         gastos.put("Transporte", new ArrayList<>(List.of(20.20, 10.50)));
         gastos.put("Ocio", new ArrayList<>(List.of(30.40, 40.0)));
+        
+        System.out.println(gastos);
+        
+        // Registrar gastos
+        registrarGasto(gastos, "Comida", 100);
+        registrarGasto(gastos, "Transporte", 90.0);
+        registrarGasto(gastos, "Ocio", 10.0);
+        registrarGasto(gastos, "Comida", 65.99);
+        registrarGasto(gastos, "Transporte", 2.99);
+        registrarGasto(gastos, "Ocio", 35.5);
 
         for (Map.Entry<String, ArrayList<Double>> elemento : gastos.entrySet()) {
 
             System.out.println("Categoría: " + elemento.getKey() + elemento.getValue());
-
+            
             double total = 0;
             for (Double gastosC: elemento.getValue()) {
                 total += gastosC;
             }
-                System.out.println("Total de gastos: " + total);
+            System.out.println("Total de gastos: " + total);
             
         }
     }
@@ -228,4 +237,12 @@ public class EjerciciosRepaso {
         cantidades.add(cantidad);
         mapa.put(categoría, cantidades);
     }
+    
+    public static void registrarGasto2(HashMap<String, ArrayList<Double>> mapa, String categoria, double cantidad) {
+        if (!mapa.containsKey(categoria)) {
+            mapa.put(categoria, new ArrayList<>());
+        }
+        mapa.get(categoria).add(cantidad);
+    }
+    
 }

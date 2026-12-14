@@ -3,6 +3,7 @@
  */
 package com.mycompany.colecciones;
 
+import RepasoExamen.ColaImpresora;
 import RepasoExamen.EjerciciosRepaso;
 import RepasoExamen.RepasoExamen;
 import java.util.ArrayDeque;
@@ -47,7 +48,8 @@ public class Colecciones {
         //ejercicio9(sc);
         //ejercicio10(sc);
         //RepasoExamen.main(args);
-        EjerciciosRepaso.main(args);
+        //EjerciciosRepaso.main(args);
+        ColaImpresora.main(args);
     }
 
     public static void ejercicio1() {
